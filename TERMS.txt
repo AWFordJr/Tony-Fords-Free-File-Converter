@@ -1,0 +1,25 @@
+Tony Ford's Free File Converter - Terms of Use (version 1)
+
+This app is FREE to use. It is not open source.
+
+By using this app you agree that:
+
+1. You may use this app for free, for personal use, as often as you like.
+2. You may share the original, unchanged app with others, for free.
+3. You may NOT change, modify, patch, decompile, or re-brand the app.
+4. You may NOT bundle the app with installers, toolbars, adware, or any
+   other software, and you may NOT repackage it inside another installer.
+5. You may NOT sell the app, charge for it, put it behind a paywall, or use
+   it to make money or gain any kind of payment or compensation.
+6. The app is provided "as is", with no warranty. Always keep a backup of
+   files that matter to you. The author is not responsible for any loss.
+7. Only convert files you have the right to use.
+
+Third-party parts
+-----------------
+This app uses FFmpeg (https://ffmpeg.org) as a separate program to do the
+conversions, and Qt for Python / PySide6 (https://www.qt.io) for its window.
+These parts are NOT covered by the terms above. They keep their own open
+source licenses (FFmpeg: GPL/LGPL, PySide6: LGPL v3). FFmpeg's license and
+where to get its source code are in Help > FFmpeg info and license.
+The "no changes" rule applies only to Tony Ford's own app.
