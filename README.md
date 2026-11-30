@@ -10,13 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-Latest_Release-3daee9?style=for-the-badge&labelColor=31363b" alt="Download"></a>
-  <img src="https://img.shields.io/badge/Windows_%7C_Linux-Portable-3daee9?style=for-the-badge&labelColor=31363b" alt="Windows and Linux">
-  <a href="https://tonyford.us"><img src="https://img.shields.io/badge/Forums-TonyFord.us-3daee9?style=for-the-badge&labelColor=31363b" alt="TonyFord.us forums"></a>
-</p>
-
-<p align="center">
-  <img src="screenshots/convert.png" alt="The Convert tab" width="100%">
+  <a href="#-screenshots"><img src="screenshots/convert.png" alt="The Convert tab" width="100%"></a>
 </p>
 
 ## What it does
@@ -117,4 +111,4 @@ My forums open the **first week of December 2026** at **[TonyFord.us](https://to
 
 ---
 
-<p align="center"><sub>© 2026 Anthony W. Ford, Jr. (Tony Ford) · <a href="https://github.com/AWFordJr">More free apps</a> · <a href="https://tonyford.us">TonyFord.us</a></sub></p>
+<p align="center"><sub>© 2026 Anthony W. Ford, Jr. (Tony Ford) · <a href="https://github.com/AWFordJr">More free apps</a></sub></p>
