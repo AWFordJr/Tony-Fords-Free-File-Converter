@@ -23,12 +23,11 @@ There are no ads, no accounts, and no catch.
 
 ## 📥 Download
 
-Downloads are **coming soon** to the **[Releases page](../../releases)**.
+Get it from the **[Releases page](../../releases/latest)**.
 
 | System | File | Notes |
 |---|---|---|
 | **Windows** | `TonyFordFreeFileConverter.exe` | One portable file with FFmpeg built in. No install needed: just run it. |
-| **Linux** | `TonyFordFreeFileConverter` | One portable file. Run `chmod +x TonyFordFreeFileConverter` first, and install FFmpeg (`sudo apt install ffmpeg`). |
 
 Settings are saved next to the app, so you can carry it on a USB stick.
 
