@@ -23,7 +23,7 @@ There are no ads, no accounts, and no catch.
 
 ## 📥 Download
 
-Get it from the **[Releases page](../../releases/latest)**.
+Downloads are **coming soon** to the **[Releases page](../../releases)**.
 
 | System | File | Notes |
 |---|---|---|
